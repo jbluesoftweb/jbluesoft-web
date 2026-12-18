@@ -1,0 +1,26 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="360" fill="#0B1220"/>
+  <g stroke="#2E7DF6" stroke-opacity="0.08">
+    <path d="M0 60H640M0 120H640M0 180H640M0 240H640M0 300H640"/>
+    <path d="M80 0V360M160 0V360M240 0V360M320 0V360M400 0V360M480 0V360M560 0V360"/>
+  </g>
+  <!-- Halo -->
+  <circle cx="320" cy="180" r="120" fill="#2E7DF6" fill-opacity="0.12"/>
+  <circle cx="320" cy="180" r="120" stroke="#2E7DF6" stroke-opacity="0.4" stroke-width="2"/>
+  <!-- Muela estilizada -->
+  <path d="M268 112
+           C 284 96, 304 104, 320 114
+           C 336 104, 356 96, 372 112
+           C 390 130, 386 166, 376 190
+           C 368 210, 364 236, 356 256
+           C 350 270, 336 266, 334 250
+           C 331 230, 328 214, 320 214
+           C 312 214, 309 230, 306 250
+           C 304 266, 290 270, 284 256
+           C 276 236, 272 210, 264 190
+           C 254 166, 250 130, 268 112 Z"
+        fill="#121B2E" stroke="#5FE0C0" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M292 140 C 302 132, 312 134, 320 140" stroke="#2E7DF6" stroke-width="5" stroke-linecap="round"/>
+  <!-- Destello -->
+  <path d="M410 108 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6 z" fill="#5FE0C0"/>
+</svg>

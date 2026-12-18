@@ -1,5 +1,6 @@
 :root {
 
+/* Colores base */
 --bg-base: #0B1220;
 --bg-secondary: #121B2E;
 --accent-primary: #2E7DF6;
@@ -7,9 +8,30 @@
 --text-primary: #E8ECF4;
 --text-secondary: #8A93A6;
 
+/* Bordes finos: un tono apenas más claro que la superficie */
+--border-subtle: #1E2940;
+--border-strong: #2C3A57;
+
+/* Tipografía */
 --font-heading: 'Space Grotesk', sans-serif;
 --font-body: 'Inter', sans-serif;
 --font-mono: 'JetBrains Mono', monospace;
 
-    
+/* Escala de espaciado (base 4px) */
+--space-1: 0.25rem;  /*  4px */
+--space-2: 0.5rem;   /*  8px */
+--space-3: 0.75rem;  /* 12px */
+--space-4: 1rem;     /* 16px */
+--space-5: 1.5rem;   /* 24px */
+--space-6: 2rem;     /* 32px */
+--space-7: 3rem;     /* 48px */
+--space-8: 4rem;     /* 64px */
+--space-section: clamp(4rem, 8vw, 6rem); /* 64px en móvil → 96px en escritorio */
+
+/* Forma y movimiento */
+--radius-card: 14px;
+--radius-pill: 999px;
+--nav-height: 72px;
+--transition: 180ms ease;
+
 }

@@ -1,0 +1,8 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="360" fill="#121B2E"/>
+  <g stroke="#2E7DF6" stroke-opacity="0.08">
+    <path d="M0 60H640M0 120H640M0 180H640M0 240H640M0 300H640"/>
+    <path d="M80 0V360M160 0V360M240 0V360M320 0V360M400 0V360M480 0V360M560 0V360"/>
+  </g>
+  <text x="320" y="200" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="72" font-weight="500" fill="#5FE0C0">&lt;/&gt;</text>
+</svg>

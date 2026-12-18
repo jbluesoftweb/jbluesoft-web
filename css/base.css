@@ -19,16 +19,44 @@ body {
     background: var(--bg-base);
     color: var(--text-primary);
     font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
 }
 
 /* Todos los encabezados usan la tipografía de títulos */
 h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-heading);
+    color: var(--text-primary);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+}
+
+p {
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
 }
 
 /* Clase utilitaria para texto con fuente monoespaciada */
 .mono {
     font-family: var(--font-mono);
+}
+
+/* Selección de texto discreta */
+::selection {
+    background: rgba(95, 224, 192, 0.25);
+    color: var(--text-primary);
+}
+
+/* Foco visible y consistente para navegación con teclado */
+:focus-visible {
+    outline: 2px solid var(--accent-secondary);
+    outline-offset: 2px;
 }
 
 /* Respeta la preferencia de accesibilidad "reduce motion" */
@@ -37,5 +65,9 @@ h1, h2, h3, h4, h5, h6 {
         scroll-behavior: auto;
     }
 
-    /* Hero es estático, sin animaciones */
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
 }
