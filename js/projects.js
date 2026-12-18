@@ -11,7 +11,7 @@ const PROJECTS = [
         description: 'Sistema web de gestión administrativa: control de asistencia del personal, usuarios, roles y sucursales. Spring Boot y PostgreSQL.',
         image: 'assets/img/project-erp-admin.svg',
         videos: '#', // TODO: pegar URL
-        info: '#' // TODO: pegar URL
+        info: 'erp-admin.html'
     },
     {
         name: 'erp-dento',

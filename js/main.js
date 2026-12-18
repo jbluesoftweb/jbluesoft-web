@@ -1,7 +1,8 @@
 const MAX_PROJECTS = 8;
 
 // Botón de la tarjeta: siempre un enlace activo.
-// Con "#" (pendiente de URL) no abre pestaña nueva; con una URL real, sí.
+// Solo las URL externas (http/https) abren pestaña nueva; "#" y las páginas locales
+// (por ejemplo "erp-admin.html") se abren en la misma pestaña.
 function createProjectButton(url, label) {
     const href = (url || '').trim() || '#';
 
@@ -10,7 +11,7 @@ function createProjectButton(url, label) {
     btn.textContent = label;
     btn.href = href;
 
-    if (href !== '#') {
+    if (/^https?:\/\//i.test(href)) {
         btn.target = '_blank';
         btn.rel = 'noopener';
     }
